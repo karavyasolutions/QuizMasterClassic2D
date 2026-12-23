@@ -1,0 +1,4 @@
+# Copy this file to android/admob.properties (it is git-ignored) and put
+# QuizVerse's own AdMob App ID: AdMob > Apps > QuizVerse > App settings.
+# It contains a '~'. Ad UNIT IDs (with a '/') go in lib/ads/ad_config.dart.
+admob.appId=ca-app-pub-XXXXXXXXXXXXXXXX~XXXXXXXXXX

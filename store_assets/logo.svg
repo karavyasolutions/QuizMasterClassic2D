@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#7B2FF7"/>
+      <stop offset="1" stop-color="#B24CE8"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0.72" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7B2FF7"/>
+      <stop offset="1" stop-color="#9B3FEA"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="262" r="196" fill="url(#glow)"/>
+  <circle cx="256" cy="262" r="148" fill="#FFFFFF"/>
+  <!-- question mark -->
+  <path d="M199 222 A57 57 0 1 1 290 268 Q256 288 256 316" fill="none" stroke="url(#mark)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256" cy="376" r="25" fill="#9B3FEA"/>
+  <!-- sparkles -->
+  <path d="M402 62 Q409 104 448 112 Q409 120 402 162 Q395 120 356 112 Q395 104 402 62 Z" fill="#FFC21A"/>
+  <path d="M100 370 Q104 395 128 400 Q104 405 100 430 Q96 405 72 400 Q96 395 100 370 Z" fill="#FFFFFF"/>
+  <circle cx="440" cy="400" r="9" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="82" cy="110" r="7" fill="#FFFFFF" opacity="0.5"/>
+</svg>
