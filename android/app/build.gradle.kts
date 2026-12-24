@@ -34,7 +34,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.karavyasolutions.quizmasterclassic2d"
+        applicationId = "com.karavyasolutions.quizmasterclassic"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = 24
